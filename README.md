@@ -135,6 +135,7 @@ This research field is evolving rapidly; star this repository to keep up with th
 * [2023/08] **Gentopia: A Collaborative Platform for Tool-Augmented LLMs.** *Xu et al. EMNLP.* [[paper](https://arxiv.org/pdf/2308.04030)] [[repo](https://github.com/Gentopia-AI/Gentopia)]
 * [2023/08] **Flows: Building Blocks of Reasoning and Collaborating AI.** *Josifoski et al. arXiv.* [[paper](https://arxiv.org/pdf/2308.01285)] [[repo](https://github.com/epfl-dlab/cc_flows)]
 * [2023/08] **CodeCoT: Tackling Code Syntax Errors in CoT Reasoning for Code Generation.** *Huang et al. arXiv.* [[paper](https://arxiv.org/pdf/2308.08784)]
+* [2023/07] **RLTF: Reinforcement learning from unit test feedback.** *Liu, Jiate, et al. TMLR.* [[paper](https://openreview.net/forum?id=hjYmsV6nXZ)]
 * [2023/06] **SELFEVOLVE: A Code Evolution Framework via Large Language Models.** *Jiang et al. arXiv.* [[paper](https://arxiv.org/pdf/2306.02907)]
 * [2023/06] **InterCode: Standardizing and Benchmarking Interactive Coding with Execution Feedback.** *Yang et al. NeurIPS.* [[paper](https://arxiv.org/pdf/2306.14898)] [[repo](https://intercode-benchmark.github.io/)]
 * [2023/06] **IS SELF-REPAIR A SILVER BULLET FOR CODE GENERATION?.** *Olausson et al. ICLR.* [[paper](https://arxiv.org/pdf/2306.09896)] [[repo](https://github.com/theoxo/self-repair)]
