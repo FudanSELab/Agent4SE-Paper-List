@@ -773,6 +773,7 @@ This research field is evolving rapidly; star this repository to keep up with th
 
 #### Requirements Phase
 
+* [2026/12] **Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions.** *Chen et al. arXiv.* [[paper](https://arxiv.org/abs/2612.49042)] [[repo](https://github.com/ZihanChen1995/asking-or-confirming)]
 * [2024/05] **MARE: Multi-Agents Collaboration Framework for Requirements Engineering.** *Jin et al. arXiv.* [[paper](https://arxiv.org/pdf/2405.03256)]
 * [2024/02] **Executable Code Actions Elicit Better LLM Agents.** *Wang et al. ICML.* [[paper](https://arxiv.org/pdf/2402.01030)] [[repo](https://github.com/xingyaoww/code-act)]
 * [2024/01] **Experimenting a New Programming Practice with LLMs.** *Zhang et al. arXiv.* [[paper](https://arxiv.org/pdf/2401.01062)] [[repo](https://drive.google.com/drive/folders/1i0UWqy1K4WwaCLnb7yhyQfV8UqjdXSkl?usp=sharing)]
